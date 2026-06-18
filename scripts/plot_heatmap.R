@@ -8,12 +8,12 @@ library(dplyr)
 library(tidyr)
 library(ggplot2)
 
-input_dir <- "/data/local/jy1008/spatial-cdiff-mcspace/foliome-seq/deseq2_res_tables_filter10_minsubj2_displocal"
+input_dir <- "results/deseq2_res_tables_filter10_minsubj2_displocal"
 filtered_foli_data <- read.table(file.path(input_dir, "filtered_foli_data.tsv"),
                                  header = TRUE, row.names = 1, check.names = FALSE)
 gene_names <- colnames(filtered_foli_data)
 
-meta_data <- read.table("foli.tsv", sep = "\t", header = TRUE, row.names = 1)
+meta_data <- read.table("data/foli.tsv", sep = "\t", header = TRUE, row.names = 1)
 
 # remove 2F from day 19 only
 meta_data <- meta_data[

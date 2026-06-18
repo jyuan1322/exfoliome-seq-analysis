@@ -1,0 +1,45 @@
+CELLULAR RESPONSE TO CYTOKINE STIMULUS
+"Abcb1a", "Acod1", "Casp1", "Ccl17", "Ccl20", "Ccl25", "Ccl3", 
+"Ccl4", "Ccr1", "Cd24a", "Coro1a", "Cxcl10", "Cxcl2", "Cxcl3", 
+"Cxcl5", "Fcer1g", "Gapdh", "Gbp2", "Ifitm6", "Ifngr1", "Iigp1", 
+"Il10rb", "Il18", "Il1a", "Il1b", "Isg15", "Jak2", "Lilrb4a", 
+"Nos2", "Pparg", "Saa3", "Stat1", "Tlr4", "Tnf", "Tnfrsf1a", 
+"Tyk2", "Vim", "Zbp1"
+
+DEFENSE RESPONSE TO GRAM-NEGATIVE BACTERIUM
+"Defa2", "Defa20", "Defa21", "Defa22", "Defa24", "Defa30", 
+"Lypd8", "Lyz1", "Lyz2", "Reg3b", "Reg3g", "Tnfrsf14"
+
+PATTERN RECOGNITION RECEPTOR SIGNALING PATHWAY
+"Clec4e", "S100a8", "S100a9", "Slc15a3"
+
+ACUTE INFLAMMATORY RESPONSE
+"C3", "Fcgr4", "Hp", "Ptgs2"
+
+CELL SURFACE RECEPTOR SIGNALING PATHWAY
+"Acvr2a", "Ada", "Bcl2a1a", "Bcl2a1b", "Cela1", "Crlf2", "Csf2ra", 
+"Csf3r", "Cxcr2", "Cxcr4", "Il13ra1", "Il1r2", "Il1rn", "Krt18", 
+"Krt19", "Ltb", "Ltbr", "Mmp9", "Osm", "Pdgfa", "Socs3", "Stat3", 
+"Tgfbr1", "Tnfrsf12a", "Tnfsf14", "Vegfa"
+
+CELLULAR RESPONSE TO CHEMICAL STIMULUS
+"Aqp8", "Clca1", "Cyp2c55", "Cyp2d9", "Fabp1", "Gnai3", "Ly6g", 
+"Ly6m", "Psap", "Retnlg", "Sdhd", "Slc26a3", "Tmigd1"
+
+INTRACELLULAR SIGNAL TRANSDUCTION
+"Ace2", "Dbndd2", "Rnaseh2b", "Sct"
+
+OTHER
+"Atf7ip", "Bcl2a1d.Bcl2a1a", "Bco1", "Car1", "Car4", "Cbll1", 
+"Clca3b", "Clca4a", "Clca4b", "Cldn15", "Cog7", "Dazap2", "Defa24.Defa30", 
+"Defa24.Defa33.Defa32.Defa20.Defa2", "Defa32", "Defa33.Defa2", 
+"Fabp2", "Fcgbp", "Gm12033.Gm13394.Gm5559", "Gm14914", "Gm37738", 
+"Gm9733", "Hdc", "Hnf4g", "Inpp1", "Lilrb4b.Lilrb4a", "Ly6d", 
+"Muc2", "Myd88.Acaa1a", "Myoz3", "Ndufa9", "Oat", "Or5t9", "Pggt1b", 
+"Plb1", "Ppy", "Prpsap1", "Ptma", "Pyy", "Rab8b", "Rtca", "Senp1", 
+"Sirpb1c", "Slc5a1", "Slc6a14", "Slc9a3r1", "St6galnac6", "Sval1", 
+"Syne2", "Tff3", "Tm4sf5", "Trappc10", "Tspan1", "Ugt1a6a.Ugt1a7c.Ugt1a6b", 
+"X1810065E05Rik", "Arg2", "Bmp2", "Cd52", "Cd55", "Clec4d", "Cxcl16", "Gsta1", 
+"Gzma", "Ido1", "Ifi27l2b", "Itln1", "Lamp1", "Lcn2", "Lrg1", 
+"Ly6a", "Lypd8l", "Mptx1", "Nts", "Ptger4", "Reg4", "Retnlb", 
+"Slfn4", "Tjp1", "Tyrobp", "Ubd", "Zg16"

@@ -12,7 +12,7 @@ library(AnnotationDbi)
 library(pbapply)
 library(igraph)
 
-working_dir <- "/data/local/jy1008/spatial-cdiff-mcspace/foliome-seq/deseq2_res_tables_filter10_minsubj2_displocal"
+working_dir <- "results/deseq2_res_tables_filter10_minsubj2_displocal"
 filename <- file.path(working_dir, "acute_infection_res.csv")
 res <- read.csv(filename, header = TRUE, stringsAsFactors = FALSE)
 rownames(res) <- res$gene

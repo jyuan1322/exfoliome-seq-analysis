@@ -17,14 +17,14 @@ filter_min_subjects <- 2
 deseq2_disp_fit_type <- "local"
 # deseq2_disp_fit_type <- "mean"
 # deseq2_disp_fit_type <- "gene_est_only"
-output_dir_name <- paste0("deseq2_res_tables_filter", filter_count_thresh,
+output_dir_name <- paste0("results/deseq2_res_tables_filter", filter_count_thresh,
                              "_minsubj", filter_min_subjects,
                              "_disp", deseq2_disp_fit_type)
 dir.create(output_dir_name, showWarnings = FALSE)
 plot_trajectories <- TRUE
 
-foli_data <- read.table("foli_counts.tsv", sep = "\t", header = TRUE, row.names = 1)
-meta_data <- read.table("foli.tsv", sep = "\t", header = TRUE, row.names = 1)
+foli_data <- read.table("data/foli_counts.tsv", sep = "\t", header = TRUE, row.names = 1)
+meta_data <- read.table("data/foli.tsv", sep = "\t", header = TRUE, row.names = 1)
 
 # remove 2F mouse entirely
 # meta_data <- meta_data[meta_data$mouse != "2F", ]
@@ -257,7 +257,7 @@ if (plot_trajectories) {
       }
     }
   } else {
-    meta_data_orig <- read.table("foli.tsv", sep = "\t", header = TRUE, row.names = 1)
+    meta_data_orig <- read.table("data/foli.tsv", sep = "\t", header = TRUE, row.names = 1)
     meta_data_orig <- meta_data_orig %>%
     mutate(time_days = recode(as.character(time),
                               "121" = 1,
