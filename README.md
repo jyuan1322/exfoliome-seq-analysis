@@ -44,6 +44,12 @@ R packages used across the pipeline:
 
 Install Bioconductor packages via `BiocManager::install(...)` and CRAN packages via `install.packages(...)`.
 
+## Installation
+```bash
+micromamba create -n r-microbiome -f environment.yml
+micromamba activate r-microbiome
+```
+
 ## Usage
 
 ```bash
